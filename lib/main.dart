@@ -1,3 +1,4 @@
+import 'package:chat_bot/core/app_routes/app_routes.dart';
 import 'package:flutter/material.dart';
 
 import 'feature/home_page/presentation/ui/home_page.dart';
@@ -14,11 +15,13 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Demo',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
 
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:HomePage(),
+      routes: AppRoutes.routes,
+      initialRoute: AppRoutes.homePage,
     );
   }
 }
